@@ -1,0 +1,56 @@
+Order ID,Order Date,Customer Name,Department,Region,Sales Amount,Product
+1001,2026-01-03,Acme Corp,Sales,North,4500,Software
+1002,2026-01-04,Delta Ltd,Marketing,East,3200,Consulting
+1003,2026-01-05,Omega Inc,Finance,West,1200,Subscription
+1004,2026-01-06,BlueWave,Operations,South,2850,Hardware
+1005,2026-01-07,Vertex LLC,HR,Central,750,Service
+1006,2026-01-08,Acme Corp,Sales,North,4500,Software
+1007,2026-01-09,Beacon Co,Marketing,East,NaN,Subscription
+1008,2026-01-10,Edge Solutions,Finance,West,900,Support
+1009,2026-01-11,Omega Inc,Operations,South,2600,Hardware
+1010,2026-01-12,Skyline,Support,Central,1150,Consulting
+1011,2026-01-13,Delta Ltd,Sales,North,,Software
+1012,2026-01-14,Titan Group,Marketing,East,2700,Subscription
+1013,2026-01-15,Acme Corp,Finance,West,1800,Service
+1014,2026-01-16,BlueWave,Operations,South,2950,Hardware
+1015,2026-01-17,Vertex LLC,HR,Central,760,Service
+1016,2026-01-18,,Sales,North,4800,Software
+1017,2026-01-19,Beacon Co,Marketing,East,3250,Consulting
+1018,2026-01-20,Edge Solutions,Finance,West,930,Subscription
+1019,2026-01-21,Omega Inc,Operations,South,,Hardware
+1020,2026-01-22,Skyline,Support,Central,1200,Consulting
+1021,2026-01-23,Delta Ltd,Sales,North,4550,Software
+1022,2026-01-24,Titan Group,Marketing,East,2850,Subscription
+1023,2026-01-25,Acme Corp,Finance,West,1900,Service
+1024,2026-01-26,BlueWave,Operations,South,2980,Hardware
+1025,2026-01-27,Vertex LLC,HR,Central,740,Service
+1026,2026-01-28,Beacon Co,Sales,North,4700,Software
+1027,2026-01-29,Edge Solutions,Marketing,East,3100,Consulting
+1028,2026-01-30,Omega Inc,Finance,West,NaN,Subscription
+1029,2026-01-31,Skyline,Operations,South,2550,Hardware
+1030,2026-02-01,Delta Ltd,Support,Central,1180,Consulting
+1031,2026-02-02,Acme Corp,Sales,North,4500,Software
+1032,2026-02-03,Titan Group,Marketing,East,2720,Subscription
+1033,2026-02-04,BlueWave,Finance,West,1750,Service
+1034,2026-02-05,Vertex LLC,Operations,South,3000,Hardware
+1035,2026-02-06,Beacon Co,HR,Central,780,Service
+1036,2026-02-07,Acme Corp,Sales,North,4500,Software
+1037,2026-02-08,Edge Solutions,Marketing,East,3150,Consulting
+1038,2026-02-09,Omega Inc,Finance,West,1230,Subscription
+1039,2026-02-10,Skyline,Operations,South,2650,Hardware
+1040,2026-02-11,Delta Ltd,Support,Central,1170,Consulting
+1041,2026-02-12,Acme Corp,Sales,North,4550,Software
+1042,2026-02-13,Titan Group,Marketing,East,2790,Subscription
+1043,2026-02-14,Beacon Co,Finance,West,1850,Service
+1044,2026-02-15,BlueWave,Operations,South,2950,Hardware
+1045,2026-02-16,Vertex LLC,HR,Central,760,Service
+1046,2026-02-17,Edge Solutions,Sales,North,4650,Software
+1047,2026-02-18,Omega Inc,Marketing,East,,Consulting
+1048,2026-02-19,Skyline,Finance,West,1300,Subscription
+1049,2026-02-20,Delta Ltd,Operations,South,2500,Hardware
+1050,2026-02-21,Acme Corp,Support,Central,1220,Consulting
+1051,2026-02-22,Beacon Co,Sales,North,4700,Software
+1052,2026-02-23,Vertex LLC,Marketing,East,2680,Subscription
+1053,2026-02-24,Edge Solutions,Finance,West,1750,Service
+1054,2026-02-25,Omega Inc,Operations,South,3000,Hardware
+1055,2026-02-26,Skyline,HR,Central,790,Service

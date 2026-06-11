@@ -1,0 +1,10 @@
+data-cleaning
+reporting
+automation
+python
+pandas
+matplotlib
+internship-project
+sales-analytics
+excel
+csv
